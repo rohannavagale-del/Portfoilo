@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohan Navagale - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">RN</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <button class="dark-mode-toggle" id="dark-mode-toggle" aria-label="Toggle dark mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-animation">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+            </div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-centered-content">
+                <div class="hero-profile-avatar">
+                    <div class="avatar-glow"></div>
+                    <img src="photo.jpeg" alt="Rohan Navgale">
+                </div>
+                
+                <h1 class="hero-title">Rohan Navgale</h1>
+                
+                <h2 class="hero-subtitle">
+                    Machine Learning | MLOps | Data Science
+                </h2>
+                
+                <p class="hero-description">
+                    I build Machine Learning and Data Science systems not because the technology is impressive, but because the right solution at the right moment can genuinely change how people work, decide, and grow. My approach starts long before any model is trained — understanding the real problem, questioning assumptions, and making sure the work is grounded in what actually matters. I write code the way I think: deliberately, with an eye for the details others overlook, and always with the end user somewhere in the back of my mind. The problems I'm drawn to are the ones without clean answers, where the data is messy, the requirements keep shifting, and getting it right takes more than just technical skill — it takes judgment.
+                </p>
+                
+                <div class="hero-buttons">
+                    <a href="https://github.com/rohannavagale-del" class="btn-github-pill" target="_blank" rel="noopener">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/rohan-navagale-983754378" class="btn-linkedin-pill" target="_blank" rel="noopener">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-text">Scroll to explore</div>
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-bg-animation">
+            <div class="about-particles">
+                <div class="particle particle-1"></div>
+                <div class="particle particle-2"></div>
+                <div class="particle particle-3"></div>
+                <div class="particle particle-4"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="about-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-subtitle">
+                    <span class="subtitle-text">📍 Working at the Intersection of Data & Intelligence</span>
+                </div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-main">
+                    <div class="about-intro">
+                        <div class="intro-card">
+                            <div class="intro-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3 class="intro-title">Who Am I?</h3>
+                            <p class="intro-text">
+                                <strong>Machine Learning is my core</strong> — I dig into raw, messy datasets, clean them into something meaningful, extract insights that actually tell a story, and build models that make sense of it all.
+                            </p>
+                            
+                            <div class="workflow-section">
+                                <h3 class="workflow-title"><i class="fas fa-tasks"></i> My Core Workflow</h3>
+                                <ul class="workflow-list">
+                                    <li><strong>Data Wrangling & Cleaning</strong> — turning chaos into structure</li>
+                                    <li><strong>Exploratory Data Analysis</strong> — finding patterns others miss</li>
+                                    <li><strong>Model Building & Evaluation</strong> — from regression to neural networks</li>
+                                </ul>
+                            </div>
+                            
+                            <p class="intro-drive">
+                                "What drives me is the messy part — the dataset that doesn't make sense, the model that won't converge, the insight hiding three layers deep. I like finding those problems and solving them properly."
+                            </p>
+                            
+                            <div class="internship-badge">
+                                <i class="fas fa-briefcase"></i> Currently interning at <strong>Syntecx</strong>, where I'm applying these skills in a real-world environment and growing fast.
+                            </div>
+                            
+                            <p class="intro-text">
+                                I'm a proud member of <strong>Google Developer Groups (GDG)</strong> and a 2nd-year B.Tech CSE student at <strong>MIT ADT University</strong>, actively looking for internships, projects, and collaborations in ML and data-driven development.
+                            </p>
+                            
+                            <div class="cta-callout">
+                                If you're building something with data at its core — <a href="#contact" class="cta-link">let's talk</a>.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-journey">
+                        <h3 class="journey-title">My Journey</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-marker">
+                                    <i class="fas fa-school"></i>
+                                </div>
+                                <div class="timeline-content">
+                                    <h4>Schooling</h4>
+                                    <p>St. Aloysius Convent High School</p>
+                                    <span class="timeline-date">Completed in 2024</span>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <div class="timeline-content">
+                                    <h4>Higher Education</h4>
+                                    <p>B.Tech Computer Science Engineering</p>
+                                    <p class="college-name">MIT ADTU</p>
+                                    <span class="timeline-date">2024 - 2028</span>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <div class="timeline-content">
+                                    <h4>Specialization</h4>
+                                    <p>Deep dive into AI/ML & Data Science</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker">
+                                    <i class="fas fa-rocket"></i>
+                                </div>
+                                <div class="timeline-content">
+                                    <h4>Projects & Innovation</h4>
+                                    <p>Building cutting-edge ML applications</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="about-sidebar">
+                    <div class="skills-showcase">
+                        <h3 class="skills-title">Core Competencies</h3>
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <i class="fab fa-python"></i>
+                                </div>
+                                <h4>Python</h4>
+                                <p>Data Science & ML</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <h4>Machine Learning</h4>
+                                <p>Deep Learning & NLP</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <i class="fab fa-react"></i>
+                                </div>
+                                <h4>Web Development</h4>
+                                <p>React & Full-Stack</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <i class="fas fa-cloud"></i>
+                                </div>
+                                <h4>Cloud & DevOps</h4>
+                                <p>AWS & MLOps</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-stats-enhanced">
+                        <h3 class="stats-title">Impact & Numbers</h3>
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-calendar-alt"></i>
+                                </div>
+                                <div class="stat-content">
+                                    <h3 class="stat-number">2+</h3>
+                                    <p class="stat-label">Years Experience</p>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-project-diagram"></i>
+                                </div>
+                                <div class="stat-content">
+                                    <h3 class="stat-number">10+</h3>
+                                    <p class="stat-label">Projects Completed</p>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="stat-content">
+                                    <h3 class="stat-number">5+</h3>
+                                    <p class="stat-label">Happy Clients</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="personal-interests">
+                        <h3 class="interests-title">Beyond Code</h3>
+                        <div class="interests-list">
+                            <div class="interest-item">
+                                <span class="interest-icon">🏸</span>
+                                <div class="interest-content">
+                                    <h4>Competitive Badminton</h4>
+                                    <p>Strategy & Discipline</p>
+                                </div>
+                            </div>
+                            <div class="interest-item">
+                                <span class="interest-icon">💪</span>
+                                <div class="interest-content">
+                                    <h4>Fitness Enthusiast</h4>
+                                    <p>Health & Wellness</p>
+                                </div>
+                            </div>
+                            <div class="interest-item">
+                                <span class="interest-icon">📚</span>
+                                <div class="interest-content">
+                                    <h4>Continuous Learning</h4>
+                                    <p>AI Research & Trends</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-cta">
+                <div class="cta-content">
+                    <h3>Let's Build Something Amazing Together!</h3>
+                    <p>I'm always interested in discussing new opportunities, innovative projects, and technology challenges.</p>
+                    <div class="cta-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-envelope"></i> Get In Touch
+                        </a>
+                        <a href="#projects" class="btn btn-outline">
+                            <i class="fas fa-folder-open"></i> View My Work
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="projects-bg-animation">
+            <div class="projects-particles">
+                <div class="project-particle particle-1"></div>
+                <div class="project-particle particle-2"></div>
+                <div class="project-particle particle-3"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="projects-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-subtitle">
+                    <span class="subtitle-text">💼 Showcasing Innovation & Technical Excellence</span>
+                </div>
+                <div class="projects-filter">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="ml">Machine Learning</button>
+                    <button class="filter-btn" data-filter="web">Web Development</button>
+                    <button class="filter-btn" data-filter="data">Data Science</button>
+                </div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="ml">
+                    <div class="project-image">
+                        <img src="resu.png" alt="AI Resume Analyzer Application">
+                        <div class="project-overlay">
+                            <div class="project-category">
+                                <span class="category-badge">🤖 AI/ML</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">AI Resume Analyzer & Skill Gap Finder</h3>
+                            <div class="project-status">
+                                <span class="status-badge completed">✅ Completed</span>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            A comprehensive AI-powered web application that analyzes resumes against job descriptions in real-time. Features include skill matching algorithms, compatibility scoring, personalized learning recommendations, and support for both default and custom job roles. Successfully processes PDF uploads and provides actionable insights for job seekers.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Machine Learning</span>
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">Scikit-Learn</span>
+                            <span class="tech-tag">Data Analysis</span>
+                            <span class="tech-tag">Web Development</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://resume-analyzer-wfgnf8wf8a9atd2jvclu9s.streamlit.app/" class="project-link" target="_blank" rel="noopener">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/rohannavagale-del" class="project-link" target="_blank" rel="noopener">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="data">
+                    <div class="project-image">
+                        <img src="gaussian.jpeg" alt="Gaussian Distribution Visualizer">
+                        <div class="project-overlay">
+                            <div class="project-category">
+                                <span class="category-badge">📊 Data Science</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Gaussian Distribution Visualizer</h3>
+                            <div class="project-status">
+                                <span class="status-badge completed">✅ Completed</span>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            Statistical Data Visualization Tool - Developed a Python-based application to visualize the Gaussian (Normal) Distribution curve, enabling users to understand statistical data behavior through interactive graphical representation. The project demonstrates strong fundamentals in probability, data visualization, and mathematical modeling.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Matplotlib</span>
+                            <span class="tech-tag">NumPy</span>
+                            <span class="tech-tag">Statistics</span>
+                            <span class="tech-tag">Data Visualization</span>
+                            <span class="tech-tag">Mathematical Modeling</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://gaussian-distribution-visualizer-g9ycyxk9gdmwt7svhhe8yg.streamlit.app/" class="project-link" target="_blank" rel="noopener">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/rohannavagale-del" class="project-link" target="_blank" rel="noopener">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="uptrail.png" alt="Uptrail - AI-Powered Career Path Platform">
+                        <div class="project-overlay">
+                            <div class="project-category">
+                                <span class="category-badge">🌐 Full-Stack</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Uptrail — AI-Powered Career Path & Internship Discovery Platform</h3>
+                            <div class="project-status">
+                                <span class="status-badge completed">✅ Completed</span>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            Contributed to the development of Uptrail, a full-stack platform designed to bridge the gap between student skillsets and real-world career opportunities. The system enables users to analyze their skills, explore relevant career paths, and discover personalized internship opportunities through intelligent matching algorithms.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Full-Stack Development</span>
+                            <span class="tech-tag">AI/ML</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Matching Algorithms</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://uptrail.onrender.com/" class="project-link" target="_blank" rel="noopener">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/rohannavagale-del" class="project-link" target="_blank" rel="noopener">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Frontend</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-sass"></i>
+                            <span>SASS/SCSS</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-wind"></i>
+                            <span>Tailwind CSS</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-react"></i>
+                            <span>React</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-vuejs"></i>
+                            <span>Vue.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-bootstrap"></i>
+                            <span>Bootstrap</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Backend</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <i class="fab fa-node-js"></i>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-server"></i>
+                            <span>Express.js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Data Science</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>NumPy</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-table"></i>
+                            <span>Pandas</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Seaborn</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-chart-pie"></i>
+                            <span>Matplotlib</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-brain"></i>
+                            <span>Scikit-Learn</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-fire"></i>
+                            <span>PyTorch</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Tools & Others</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-docker"></i>
+                            <span>Docker</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <span>VS Code</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-figma"></i>
+                            <span>Figma</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-npm"></i>
+                            <span>npm</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-bg-animation">
+            <div class="contact-particles">
+                <div class="contact-particle particle-1"></div>
+                <div class="contact-particle particle-2"></div>
+                <div class="contact-particle particle-3"></div>
+                <div class="contact-particle particle-4"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="contact-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-subtitle">
+                    <span class="subtitle-text">Let's Build Something Amazing Together! </span>
+                </div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-intro">
+                        <h3>Ready to Collaborate?</h3>
+                        <p>
+                            I'm passionate about creating innovative solutions and would love to hear about your ideas. 
+                            Whether it's a project, opportunity, or just a tech conversation - let's connect and create something extraordinary together!
+                        </p>
+                        <div class="contact-badges">
+                            <span class="contact-badge">Available for Projects</span>
+                            <span class="contact-badge">Open to Collaboration</span>
+                            <span class="contact-badge">Quick Response</span>
+                        </div>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Reach Me Directly</h4>
+                        <div class="contact-grid">
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-info-text">
+                                    <h5>Email</h5>
+                                    <a href="mailto:rohannavagale@gmail.com">rohannavagale@gmail.com</a>
+                                    <span>Quick response guaranteed</span>
+                                </div>
+                            </div>
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-info-text">
+                                    <h5>Phone</h5>
+                                    <a href="tel:9545000165">9545000165</a>
+                                    <span>Available for calls</span>
+                                </div>
+                            </div>
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i class="fab fa-linkedin"></i>
+                                </div>
+                                <div class="contact-info-text">
+                                    <h5>LinkedIn</h5>
+                                    <a href="https://www.linkedin.com/in/rohan-navagale-983754378" target="_blank" rel="noopener">Connect with me</a>
+                                    <span>Professional network</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-cta">
+                        <h4>Let's Start the Conversation</h4>
+                        <p>I'm excited to hear about your ideas and discuss how we can work together!</p>
+                        <div class="cta-buttons">
+                            <a href="mailto:rohannavagale@gmail.com" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </a>
+                            <a href="https://www.linkedin.com/in/rohan-navagale-983754378" class="btn btn-outline" target="_blank" rel="noopener">
+                                <i class="fab fa-linkedin"></i> Connect on LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-social-enhanced">
+                        <h4>Connect Across Platforms</h4>
+                        <div class="social-links-grid">
+                            <a href="mailto:rohannavagale@gmail.com" class="social-card" aria-label="Email">
+                                <i class="fas fa-envelope"></i>
+                                <span>Email</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/rohan-navagale-983754378" class="social-card" aria-label="LinkedIn" target="_blank" rel="noopener">
+                                <i class="fab fa-linkedin"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://github.com/rohannavagale-del" class="social-card" aria-label="GitHub" target="_blank" rel="noopener">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="#" class="social-card" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                                <span>Twitter</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <div class="form-header">
+                        <h3>Send Me a Message</h3>
+                        <p>Fill out the form below and I'll get back to you as soon as possible!</p>
+                    </div>
+                    <form class="contact-form-container" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name *</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                                <div class="form-icon">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email *</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                                <div class="form-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+                            <div class="form-icon">
+                                <i class="fas fa-tag"></i>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or idea..." required></textarea>
+                            <div class="form-icon">
+                                <i class="fas fa-comment"></i>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                    
+                    <div class="form-alternatives">
+                        <h4>Other Ways to Connect</h4>
+                        <div class="quick-contact-options">
+                            <a href="mailto:rohannavagale@gmail.com" class="quick-contact-btn">
+                                <i class="fas fa-envelope"></i>
+                                <span>Email Directly</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/rohan-navagale-983754378" class="quick-contact-btn" target="_blank" rel="noopener">
+                                <i class="fab fa-linkedin"></i>
+                                <span>LinkedIn Message</span>
+                            </a>
+                            <a href="tel:9545000165" class="quick-contact-btn">
+                                <i class="fas fa-phone"></i>
+                                <span>Call Me</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="response-time">
+                        <div class="response-card">
+                            <div class="response-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="response-text">
+                                <h5>Response Time</h5>
+                                <p>Typically within 24 hours during weekdays</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Let's Connect Section -->
+    <section class="lets-connect">
+        <div class="container">
+            <h2 class="connect-title">Let's Connect</h2>
+            <p class="connect-text">I'm always interested in discussing new opportunities, innovative projects, and technology challenges.</p>
+            <div class="connect-btn-container">
+                <a href="mailto:rohannavagale@gmail.com" class="connect-btn">
+                    <i class="far fa-envelope"></i> rohannavagale@gmail.com
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" style="background-color: #000000 !important; border-top: 1px solid rgba(255, 255, 255, 0.05); padding: 2.5rem 0 !important; margin: 0 !important;">
+        <div class="container">
+            <p style="color: #64748b !important; font-size: 0.95rem !important;">&copy; 2024 Rohan Navagale. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
