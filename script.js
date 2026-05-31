@@ -26,50 +26,7 @@ function updateDarkModeIcon(theme) {
     darkModeIcon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
 }
 
-// Typing Animation
-const typingTexts = [
-    'Data Science Explorer',
-    'ML & MLOps Enthusiast',
-    'Full-Stack Developer',
-    'AI/ML Engineer',
-    'Problem Solver'
-];
 
-let textIndex = 0;
-let charIndex = 0;
-let isDeleting = false;
-let typingSpeed = 100;
-
-function typeText() {
-    const typingElement = document.querySelector('.typing-text');
-    const currentText = typingTexts[textIndex];
-    
-    if (isDeleting) {
-        typingElement.textContent = currentText.substring(0, charIndex - 1);
-        charIndex--;
-        typingSpeed = 50;
-    } else {
-        typingElement.textContent = currentText.substring(0, charIndex + 1);
-        charIndex++;
-        typingSpeed = 100;
-    }
-    
-    if (!isDeleting && charIndex === currentText.length) {
-        isDeleting = true;
-        typingSpeed = 2000; // Pause at end
-    } else if (isDeleting && charIndex === 0) {
-        isDeleting = false;
-        textIndex = (textIndex + 1) % typingTexts.length;
-        typingSpeed = 500; // Pause before next word
-    }
-    
-    setTimeout(typeText, typingSpeed);
-}
-
-// Start typing animation when page loads
-document.addEventListener('DOMContentLoaded', () => {
-    setTimeout(typeText, 1000);
-});
 
 // Download Resume functionality
 const downloadResumeBtn = document.getElementById('download-resume');
@@ -393,6 +350,34 @@ projectCards.forEach(card => {
     });
 });
 
+// Project Filtering Logic
+const filterBtns = document.querySelectorAll('.filter-btn');
+if (filterBtns.length > 0 && projectCards.length > 0) {
+    filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            // Remove active class from all filter buttons
+            filterBtns.forEach(b => b.classList.remove('active'));
+            // Add active class to the clicked button
+            btn.classList.add('active');
+            
+            const filterValue = btn.getAttribute('data-filter');
+            
+            projectCards.forEach(card => {
+                const cardCategory = card.getAttribute('data-category');
+                if (filterValue === 'all' || cardCategory === filterValue) {
+                    card.classList.remove('hide');
+                    // Reset animation so it displays cleanly
+                    card.style.animation = 'none';
+                    card.offsetHeight; /* trigger reflow */
+                    card.style.animation = null;
+                } else {
+                    card.classList.add('hide');
+                }
+            });
+        });
+    });
+}
+
 // Skill item animation
 const skillItems = document.querySelectorAll('.skill-item');
 skillItems.forEach((item, index) => {
@@ -509,3 +494,52 @@ if (connectBtn) {
         });
     });
 }
+
+// Profile Photo Lightbox Modal Popup
+document.addEventListener('DOMContentLoaded', () => {
+    const avatarImg = document.querySelector('.profile-main-img');
+    if (!avatarImg) return;
+    
+    // Create Modal Elements dynamically to avoid HTML pollution
+    const modal = document.createElement('div');
+    modal.className = 'avatar-modal';
+    modal.innerHTML = `
+        <div class="avatar-modal-close"><i class="fas fa-times"></i></div>
+        <img class="avatar-modal-img" src="" alt="Profile Photo Zoom">
+    `;
+    document.body.appendChild(modal);
+    
+    const modalImg = modal.querySelector('.avatar-modal-img');
+    const closeBtn = modal.querySelector('.avatar-modal-close');
+    
+    // Open Modal on avatar click
+    avatarImg.addEventListener('click', () => {
+        modalImg.src = avatarImg.src;
+        modal.classList.add('active');
+        document.body.style.overflow = 'hidden'; // Disable scroll behind modal
+    });
+    
+    // Close Modal function
+    const closeModal = () => {
+        modal.classList.remove('active');
+        document.body.style.overflow = ''; // Restore background scroll
+    };
+    
+    closeBtn.addEventListener('click', closeModal);
+    
+    // Close when clicking background backdrop
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+            closeModal();
+        }
+    });
+    
+    // Escape key to close
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal.classList.contains('active')) {
+            closeModal();
+        }
+    });
+});
+
+

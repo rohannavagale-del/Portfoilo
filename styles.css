@@ -1514,6 +1514,10 @@ h1, h2, h3, h4, h5, h6 {
     perspective: 1000px;
 }
 
+.project-card.hide {
+    display: none !important;
+}
+
 .project-card::before {
     content: '';
     position: absolute;
@@ -2828,19 +2832,33 @@ h1, h2, h3, h4, h5, h6 {
     transform: translateY(0);
 }
 
-/* Custom Centered Hero and Capsule Navbar Redesign to match reference screenshot */
+/* Custom Centered Hero and Capsule Navbar Redesign - High-End Human-Crafted Designer Look */
 .hero {
-    background: #000000 !important; /* Pure black hero background */
+    background-color: #0b0f19 !important; /* Premium organic dark charcoal slate background */
     min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
     position: relative;
     overflow: hidden;
-    padding-top: 4.5rem;
+    padding-top: 5rem;
 }
 
-/* Hide floating shapes so it matches the clean black look of the screenshot */
+/* Faint elegant radial background glow that feels bespoke and luxury, not AI-template neon */
+.hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 70%;
+    background: radial-gradient(circle, rgba(148, 163, 184, 0.03) 0%, rgba(148, 163, 184, 0) 70%);
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Hide floating shapes so it matches the clean look of the screenshot */
 .hero .floating-shapes, 
 .hero::before, 
 .hero-bg-animation {
@@ -2848,136 +2866,358 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .hero-container {
-    max-width: 900px;
+    max-width: 1100px;
     margin: 0 auto;
-    padding: 0 2rem;
+    padding: 2rem 2rem 5rem 2rem !important; /* Balanced spacing bottom */
     width: 100%;
-    display: block !important; /* Force block layout instead of 2-column grid */
-}
-
-.hero-centered-content {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 0.75rem; /* Tightened gap between elements */
-}
-
-/* Circular Profile Photo with Purple Glow */
-.hero-profile-avatar {
-    position: relative;
-    width: 180px; /* Increased to 180px for standard views */
-    height: 180px;
-    margin-bottom: 0.5rem;
-}
-
-.hero-profile-avatar img {
-    width: 100%;
-    height: 100%;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 3px solid rgba(255, 255, 255, 0.1);
     position: relative;
     z-index: 2;
 }
 
-/* Subtle dark violet/purple glow behind the circular profile photo */
-.avatar-glow {
-    position: absolute;
-    top: -18px;
-    left: -18px;
-    right: -18px;
-    bottom: -18px;
-    background: radial-gradient(circle, rgba(139, 92, 246, 0.45) 0%, rgba(0, 0, 0, 0) 70%);
-    border-radius: 50%;
-    filter: blur(18px);
-    z-index: 1;
-    animation: glowPulse 4s ease-in-out infinite alternate;
+/* Highly Professional Asymmetric Grid Layout */
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 3.5rem;
+    align-items: center;
+    width: 100%;
 }
 
-@keyframes glowPulse {
+.hero-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+/* Location and Availability Badge */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(16, 185, 129, 0.06);
+    border: 1px solid rgba(16, 185, 129, 0.15);
+    color: #34d399;
+    padding: 0.4rem 0.9rem;
+    border-radius: 2rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.01em;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #10b981;
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: 0 0 10px #10b981;
+    animation: statusPulse 1.5s infinite alternate;
+}
+
+@keyframes statusPulse {
     0% {
-        transform: scale(0.95);
-        opacity: 0.8;
+        opacity: 0.5;
+        transform: scale(0.9);
     }
     100% {
-        transform: scale(1.05);
-        opacity: 1.2;
+        opacity: 1;
+        transform: scale(1.15);
     }
 }
 
-/* Title & Subtitle Styling to match the screenshot */
-.hero-centered-content .hero-title {
-    font-size: 2.5rem; /* Reduced font size so the name fits on one single line */
+/* Custom Large Typography Headline */
+.hero-headline {
+    font-size: 2.85rem;
     font-weight: 700;
     color: #ffffff;
-    margin: 0;
-    letter-spacing: -0.02em;
+    line-height: 1.15;
+    margin: 0 0 1.25rem 0;
+    letter-spacing: -0.03em;
 }
 
-.hero-centered-content .hero-subtitle {
-    font-size: 1.15rem; /* Slightly smaller subheading */
-    font-weight: 500;
-    color: #94A3B8; /* Muted gray text color */
-    margin: 0;
-    word-spacing: 2px;
+.hero-headline .highlight {
+    background: linear-gradient(135deg, #77bfe2 0%, #8b5cf6 50%, #f59e0b 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
 }
 
-/* Paragraph styling */
-.hero-centered-content .hero-description {
-    font-size: 1.25rem !important; /* Increased description text size for readability */
-    color: #94A3B8 !important; /* Sophisticated gray description color */
-    max-width: 800px !important; /* Wider readable container for the new bio text */
-    line-height: 1.75 !important;
-    margin: 0 auto;
+/* Sub-heading description */
+.hero-subtext {
+    font-size: 1.05rem;
+    line-height: 1.65;
+    color: #94a3b8;
+    margin: 0 0 2rem 0;
+    max-width: 580px;
+    font-weight: 400;
 }
 
-/* Rounded Pill Buttons side-by-side */
-.hero-buttons {
+/* Quick Value Cards Grid */
+.hero-val-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+    width: 100%;
+    margin-bottom: 2.25rem;
+}
+
+.val-card {
     display: flex;
     gap: 1rem;
-    margin-top: 0.75rem;
+    align-items: flex-start;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    padding: 1rem;
+    border-radius: 0.75rem;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.val-card:hover {
+    background: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+.val-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    background: rgba(139, 92, 246, 0.08);
+    border: 1px solid rgba(139, 92, 246, 0.18);
+    color: #a78bfa;
+    border-radius: 0.5rem;
+    font-size: 1.15rem;
+    flex-shrink: 0;
+}
+
+.val-info h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #f1f5f9;
+    margin: 0 0 0.2rem 0;
+}
+
+.val-info p {
+    font-size: 0.8rem;
+    color: #64748b;
+    margin: 0;
+    line-height: 1.35;
+}
+
+/* Call-to-action layout group */
+.hero-cta-group {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+/* Primary white Vercel button */
+.btn-primary-cta {
+    background: #ffffff;
+    color: #0f172a !important;
+    padding: 0.75rem 1.6rem;
+    border-radius: 2rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    border: 1px solid #ffffff;
+    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.08);
+    font-size: 0.95rem;
+}
+
+.btn-primary-cta:hover {
+    background: #f1f5f9;
+    border-color: #f1f5f9;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(255, 255, 255, 0.15);
+}
+
+.btn-primary-cta i {
+    transition: transform 0.25s ease;
+}
+
+.btn-primary-cta:hover i {
+    transform: translateX(4px);
+}
+
+/* Secondary dark buttons */
+.btn-secondary-cta {
+    background: rgba(255, 255, 255, 0.03);
+    color: #cbd5e1 !important;
+    padding: 0.75rem 1.5rem;
+    border-radius: 2rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.95rem;
+}
+
+.btn-secondary-cta:hover {
+    background: rgba(255, 255, 255, 0.07);
+    color: #ffffff !important;
+    border-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* Interactive Developer Profile & Code Card Overlay */
+.interactive-profile-card {
+    position: relative;
+    width: 100%;
+    max-width: 380px;
+    background: rgba(15, 23, 42, 0.35);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+    margin: 0 auto;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.interactive-profile-card:hover {
+    transform: translateY(-6px) scale(1.01);
+    border-color: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 40px 85px -20px rgba(0, 0, 0, 0.9);
+}
+
+/* simulated window top tabs */
+.card-header-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.75rem 1rem;
+    background: rgba(255, 255, 255, 0.01);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.window-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.window-dot.red { background-color: #ef4444; }
+.window-dot.yellow { background-color: #f59e0b; }
+.window-dot.green { background-color: #10b981; }
+
+.tab-title {
+    font-family: 'Fira Code', 'Courier New', monospace;
+    font-size: 0.75rem;
+    color: #64748b;
+    margin-left: 0.75rem;
+    font-weight: 500;
+}
+
+.profile-photo-container {
+    position: relative;
+    width: 100%;
+    height: 260px;
+    background: #070a13;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
     justify-content: center;
 }
 
-.btn-github-pill {
-    background: #2563EB; /* Clean GitHub Blue */
-    color: #ffffff !important;
-    padding: 0.6rem 1.5rem; /* More compact buttons */
+.profile-main-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    cursor: pointer;
+}
+
+.profile-main-img:hover {
+    transform: scale(1.04);
+}
+
+.photo-overlay-tag {
+    position: absolute;
+    bottom: 0.75rem;
+    right: 0.75rem;
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #94a3b8;
+    font-size: 0.75rem;
+    padding: 0.3rem 0.75rem;
     border-radius: 2rem;
-    font-weight: 600;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    transition: all 0.3s ease;
-    border: none;
+    font-family: monospace;
+    z-index: 3;
 }
 
-.btn-github-pill:hover {
-    background: #1D4ED8;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+/* mini dashboard text console */
+.code-terminal-overlay {
+    padding: 1.25rem;
+    background: rgba(7, 10, 19, 0.95);
+    text-align: left;
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
 }
 
-.btn-linkedin-pill {
-    background: #1E293B; /* Matte dark gray/black */
-    color: #ffffff !important;
-    padding: 0.6rem 1.5rem; /* More compact buttons */
-    border-radius: 2rem;
-    font-weight: 600;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    transition: all 0.3s ease;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+.code-text {
+    margin: 0;
+    font-family: 'Fira Code', Consolas, Monaco, monospace;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: #cbd5e1;
 }
 
-.btn-linkedin-pill:hover {
-    background: #0F172A;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+/* Syntax Highlighting Colors */
+.code-text .keyword { color: #f43f5e; }
+.code-text .class-name { color: #38bdf8; }
+.code-text .method { color: #34d399; }
+.code-text .string { color: #fbbf24; }
+
+/* Grid Responsive Breakpoints for clean flow */
+@media (max-width: 992px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        text-align: center;
+    }
+    
+    .hero-left {
+        align-items: center;
+        text-align: center;
+    }
+    
+    .hero-headline {
+        font-size: 2.35rem;
+        text-align: center;
+    }
+    
+    .hero-subtext {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .hero-cta-group {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-val-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    .hero-headline {
+        font-size: 1.95rem;
+    }
 }
 
 /* Custom Centered Capsule Navbar styling to match screenshot nav */
@@ -3246,5 +3486,82 @@ h1, h2, h3, h4, h5, h6 {
 
 [data-theme="light"] .connect-text {
     color: #475569 !important;
+}
+
+/* Dynamic Avatar Lightbox Popup Modal Styling */
+.avatar-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(3, 7, 18, 0.85); /* Deep slate-black semi-transparent backdrop */
+    backdrop-filter: blur(12px); /* High-end Apple-style blur background */
+    -webkit-backdrop-filter: blur(12px);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.avatar-modal.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.avatar-modal-img {
+    max-width: 90%;
+    max-height: 80vh;
+    border-radius: 50%; /* Rounded profile representation inside popup modal */
+    border: 3px solid rgba(255, 255, 255, 0.15); /* Elegant crisp double ring structure */
+    box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.7);
+    transform: scale(0.92);
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    background: rgba(255, 255, 255, 0.02);
+    padding: 8px;
+}
+
+.avatar-modal.active .avatar-modal-img {
+    transform: scale(1);
+}
+
+.avatar-modal-close {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 1.75rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.avatar-modal-close:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.1);
+    transform: scale(1.05);
+}
+
+/* Responsiveness adjustments for standard viewports */
+@media (max-width: 768px) {
+    .avatar-modal-img {
+        max-width: 85%;
+        max-height: 60vh;
+    }
+    .avatar-modal-close {
+        top: 1.5rem;
+        right: 1.5rem;
+        font-size: 1.5rem;
+        padding: 10px;
+    }
 }
 
